@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Registro de Estudiante</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="contenedor">
+        <main style="text-align:center; padding:22px;">
+            <div class="bannerPrincipal">
+                <div class="bannerIzquierda">
+                    <div class="ilustracionBanner" aria-hidden="true">
+                        <img src="image/Diseño sin título.png" alt="logo" class="logoBanner">
+                    </div>
+                    <div>
+                        <h1>Booking Store</h1>
+                        <div class="chipBanner">Explora y compra</div>
+                    </div>
+                </div>
+            </div>
+            <div id="resultado" class="seccionFormulario" style="display:inline-block; min-width:320px; margin-top:18px;">
+                <div class="resultado-header" style="justify-content:center;text-align:center;">
+                    <div>
+                        <h2>Perfil del usuario</h2>
+                        <div class="resultado-sub">Información de la cuenta</div>
+                    </div>
+                </div>
+                <div class="resultado-body" style="margin-top:12px; text-align:left; color:var(--muted);">
+                    <div class="resultado-placeholder">Por favor registrese para continuar con la compra.</div>
+                </div>
+            </div>
+            <div id="seccionLibros" class="seccionFormulario" style="margin-top:18px;">
+                <h2>Libros disponibles</h2>
+                <ul id="lista-libros"
+                    style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;">
+                </ul>
+            </div>
+
+            <div id="carrito" class="seccionFormulario" style="margin-top:12px;display:none;">
+                <h2>Carrito</h2>
+                <ul id="items-carrito" style="list-style:none;padding:0;margin:0;"></ul>
+                <div id="carrito-total" style="margin-top:8px;font-weight:700;color:var(--gold)"></div>
+                <button id="vaciar-carrito" style="margin-top:8px;">Vaciar carrito</button>
+            </div>
+        </main>
+    </div>
+    <script src="formulario.js"></script>
+</body>
+
+</html>
